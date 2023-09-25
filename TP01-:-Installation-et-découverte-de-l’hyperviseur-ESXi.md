@@ -1,10 +1,9 @@
 Ressources à télécharger : 
 
+Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
+
 - ISO de l'hyperviseur ESXI 7
-- ISO de centos 7 : 
-1. Télécharger le fichier [CentOS-7-x86_64-DVD-2009.iso](http://centos.cu.be/7.9.2009/isos/x86_64/CentOS-7-x86_64-DVD-2009.iso)
-2. Télécharger le fichier [sha256sum.txt](http://centos.cu.be/7.9.2009/isos/x86_64/sha256sum.txt)
-3. Dans l'invite de commande, aller dans le répertoire du fichier iso téléchargé et utiliser la commande `certutil -hashfile CentOS-7-x86_64-DVD-1810.iso`
+- ISO de centos 7 
 
 
 # Installation des machines virtuelles centos 7 : 
