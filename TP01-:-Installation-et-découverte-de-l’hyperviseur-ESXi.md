@@ -100,6 +100,7 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 ### Ressources 
 
 * [How to Configure CentOS Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings)
+* [Adding VLAN Interface in CentOS/Fedora/RHEL](https://woshub.com/add-vlan-interface-centos-fedora-rhel/)
 
 ### Template
 
