@@ -97,6 +97,10 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 
 5. Testez la connexion entre le VM Client et le VM Server par le VM Bridge.
 
+### Ressources 
+
+* [How to Configure CentOS Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings)
+
 ### Template
 
 <details>
