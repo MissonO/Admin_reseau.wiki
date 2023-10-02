@@ -83,6 +83,7 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 <br>
 
 ![add port group](https://media.discordapp.net/attachments/913185675073970249/1156939054416404540/image.png?ex=6516caf5&is=65157975&hm=968499a4b4883f34bd088ef77f0cfdf15fe472dd003134b6a531a4c9e48bd0d2&=&width=1177&height=662)
+![config PG](https://media.discordapp.net/attachments/913185675073970249/1156939127816728697/image.png?ex=651b6846&is=651a16c6&hm=71f5a400ed0c81c2d9065b0df2fa276035dc616a2390ea11bf0b89003942c6d8&=&width=1177&height=662)
 </details>
 
 <details>
