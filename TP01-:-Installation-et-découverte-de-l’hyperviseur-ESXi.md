@@ -6,7 +6,7 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 - ISO de centos 7 
 
 
-# Installation des machines virtuelles centos 7 : 
+# Centos7 virtual machines installation : 
 
 1. Ouvrir sur son navigateur l'adresse IP affichée sur la vm ESXI, la page de connexion s'ouvre alors et il faut entrer ses identifiants créés lors de l'installation de ESXI.
 
