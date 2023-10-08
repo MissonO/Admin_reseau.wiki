@@ -11,7 +11,9 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 <details>
 <summary>1. Ouvrir VMware</summary>
 <br>
-![image](https://github.com/MissonO/Admin_reseau/assets/75579209/e6511e7a-ec27-4d8c-8eb3-42b495599f23)
+![Capture d’écran 2023-10-08 183045](https://github.com/MissonO/Admin_reseau/assets/75579209/09513bd1-ad0f-49fb-8eb1-a0c5cad3ac71)
+
+
 </details>
 
 
