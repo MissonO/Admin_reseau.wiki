@@ -6,7 +6,16 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 - ISO de centos 7 
 
 
-# Centos7 virtual machines installation : 
+# Installation de l'hyperviseur ESXI
+
+<details>
+<summary>1. Ouvrir VMware</summary>
+<br>
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/e6511e7a-ec27-4d8c-8eb3-42b495599f23)
+</details>
+
+
+# Installation des machines virtuelles Centos : 
 
 1. Ouvrir sur son navigateur l'adresse IP affichée sur la vm ESXI, la page de connexion s'ouvre alors et il faut entrer ses identifiants créés lors de l'installation de ESXI.
 
