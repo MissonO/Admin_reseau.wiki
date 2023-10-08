@@ -1,6 +1,6 @@
-# Ressources à télécharger : 
+# Ressources à télécharger
 
-Elles se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
+Avant de commencer il faut télécharger ces différents fichiers ISO, ils se trouvent dans le disque prof (K:) 3T > Administration des réseaux (Pratique)
 
 - ISO de l'hyperviseur ESXI 7
 - ISO de centos 7 
