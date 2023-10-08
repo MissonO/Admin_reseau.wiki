@@ -8,18 +8,47 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 
 # Installation de l'hyperviseur ESXI
 
-<details>
-<summary>1. Ouvrir VMware</summary>
-<br>
-![Capture d’écran 2023-10-08 183045](https://github.com/MissonO/Admin_reseau/assets/75579209/09513bd1-ad0f-49fb-8eb1-a0c5cad3ac71)
+1. Ouvrir VMware
 
+<details>
+<summary>2. Créer la machine virtuelle de l'hyperviseur à partir de l'iso récupéré</summary>
+<br>
+
+<details>
+<summary>2.1 Cliquez sur "Create a New Virtual Machine"</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/37a0f1b7-e5e6-45b6-b75f-6a969b7999cc)
 
 </details>
 
+<details>
+<summary>2.2 Cliquez sur "Next" pour la première étape puis sélectionnez le fichier iso de l'hyperviseur ESXI 7 et cliquez sur "next"</summary>
+<br>
 
-# Installation des machines virtuelles Centos : 
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/79f4652b-ef32-4359-ae78-fa4356876ca3)
 
-1. Ouvrir sur son navigateur l'adresse IP affichée sur la vm ESXI, la page de connexion s'ouvre alors et il faut entrer ses identifiants créés lors de l'installation de ESXI.
+</details>
+<details>
+<summary>2.3 Nommez et choisissez l'emplacement de votre hyperviseur</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/e7f5fd53-bf48-4591-a836-1e924b8bcf0a)
+
+</details>
+2.4 Sélectionnez la taille de votre hyperviseur [2 core virtualized, 4Go Memory, 142Go Hard disk thin]  
+<br>  
+<br>
+
+_(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé avec l'invite de commande en mode admin bcdedit /enum {current}. Si l'hyperviseur est en mode auto, utiliser bcdedit /set hypervisorlaunchtype off pour désactiver l'hyper v.)_
+
+</details>
+
+3. Lancez l'hyperviseur
+
+# Installation des machines virtuelles Centos 
+
+1. Une fois l'étape [Installation de l'hyperviseur ESXI](https://github.com/MissonO/Admin_reseau/wiki/TP01-%3A-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi/_edit#installation-de-lhyperviseur-esxi) réalisée, ouvrir son navigateur à l'adresse IP indiquée sur l'hyperviseur et entrer ses identifiants
 
 <details>
 <summary>2. Créer dans datastore 1, un nouveau repository pour une des vm centos (ici "centos7") et y télécharger l'iso de la vm centos.</summary>
@@ -32,19 +61,19 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 
 3. Dans l'onglet "Machines virtuelles", cliquer sur "créer/enregistrer une machine virtuelle" et dans l'étape 1, sélectionner "Créer une machine virtuelle"
 
-<details>
-<summary>4. Dans l'étape 2, choisir un nom (ici "centosServer") et sélectionner : 
+4. Dans l'étape 2, choisir un nom (ici "centos Server") et sélectionner : 
     * Comptabilité : Machine virtuelle ESXI 7.0 U2
     * Famille de systèmes d'exploitation invités : Linux
     * Version du SE invité : centOS 7 (64 bits)
-   Puis cliquer sur "suivant"</summary>
+<details>
+<summary>Puis cliquer sur "suivant"</summary>
 <br>
 
 ![step1](https://cdn.discordapp.com/attachments/913185675073970249/1155889274307219486/image.png)
 </details>
 
 <details>
-<summary>5. Dans la sélection du stockage, choisir "datastore 1" et cliquer sur "suivant"
+<summary>5. Sélectionner le datastore 1 pour le stockage
 </summary>
 <br>
 
@@ -52,45 +81,38 @@ Se trouvent dans le disque prof (K:) 3T - Administration des réseaux (Pratique)
 </details>
 
 <details>
-<summary>6. Pour l'étape 4 "Personnaliser les paramètres", sélectionner les paramètres voulus et changer "Lecteur CD/DVD 1" en indiquant "Fichier ISO banque de données" et choisir dans ses répertoires le fichier ISO de centOS que vous avez téléchargé.</summary>
+<summary>6. Personnaliser les paramètres > Lecteur de CD/DVD 1 > Fichier ISO banque de données, sélectionner le fichier Centos récupéré précédemment </summary>
 <br>
 
 ![ISO check](https://cdn.discordapp.com/attachments/1158289247606947932/1158293938449436733/image.png?ex=651bb8ca&is=651a674a&hm=f0008ff6bb8c7c48c0bbdec59134e7d8ef5d3d17b7403d97b56a71846fbaffd7&)
 </details>
 
-7. Dans l'étape finale, cliquer sur "terminer"
+7. Vérifiez les paramètres puis cliquer sur "terminer"
 
-8. Une fois fini, cliquez sur la machine virtuelle qui s'affiche dans la liste de vm affichées à droite de la page. Vous lancez la machine virtuelle et après installation, cette page devrait s'ouvrir. 
+8. Lancez la machine virtuelle
 
 <details>
-<summary>9. Configurez la "destination de l'installation" puis cliquez sur "démarrer l'installation"</summary>
+<summary>9. Configurez les différents paramètres  et la "destination de l'installation" comme sur l'exemple puis cliquez sur "démarrer l'installation"</summary>
 <br>
 
 ![installation config](https://cdn.discordapp.com/attachments/913185675073970249/1155890885020631150/image.png)
 </details>
 
 <details>
-<summary>10. Vous arriverez sur la page de création de mot de passe et d'utilisateur, configurez chaque avec vos données et cliquez sur "reboot".</summary>
+<summary>10. Créez un utilisateur avec vos identifiants choisis et cliquez sur "reboot".</summary>
 <br>
 
 ![user creation](https://media.discordapp.net/attachments/913185675073970249/1155891320162877500/image.png?width=1177&height=662)
 </details>
 
-11. Une fois relancée, la vm devrait afficher une page de connexion, vous pourrez alors vous y connecter avec vos identifiants créez.
+11. Une fois la machine virtuelle rebootée, connectez vous avec vos identifiants
 
-12. Refaire ces étapes une seconde fois pour installer la machine client.
+12. Recommencez [l'installation de l'hyperviseur ESXI](https://github.com/MissonO/Admin_reseau/wiki/TP01-%3A-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi/_edit#installation-des-machines-virtuelles-centos) afin de créer une machine virtuelle client (Centos client)
 
 # Configuration de vSwitch et installation de troisième VM
 
 <details>
-<summary>1. Dans l'onglet "Networking", cliquez sur "vSwitch0".</summary>
-<br>
-
-![vswitch location](https://media.discordapp.net/attachments/913185675073970249/1156936997575864380/image.png?ex=6516c90b&is=6515778b&hm=db56d5ab37d5eaab644bec2761d7d6e599964cfde99b82da7a00ab6e4659fe65&=&width=1177&height=662)
-</details>
-
-<details>
-<summary>Add port group</summary>
+<summary>1. Dans l'onglet "Networking", clic droit sur "vSwitch0" puis sur "Add port group"</summary>
 <br>
 
 ![add port group](https://media.discordapp.net/attachments/913185675073970249/1156939054416404540/image.png?ex=6516caf5&is=65157975&hm=968499a4b4883f34bd088ef77f0cfdf15fe472dd003134b6a531a4c9e48bd0d2&=&width=1177&height=662)
