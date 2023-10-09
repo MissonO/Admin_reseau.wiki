@@ -122,10 +122,12 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 
 12. Recommencez [l'installation de Centos](https://github.com/MissonO/Admin_reseau/wiki/TP01-:-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi#installation-des-machines-virtuelles-centos) afin de créer une machine virtuelle client (Centos client)
 
+13. Recommencez [l'installation de Centos](https://github.com/MissonO/Admin_reseau/wiki/TP01-:-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi#installation-des-machines-virtuelles-centos) afin de créer une machine virtuelle bridge (Centos bridge)
+
 # Configuration de vSwitch et installation de troisième VM
 
 <details>
-<summary>1. Dans l'onglet "Networking", clic droit sur "vSwitch0" puis sur "Add port group"</summary>
+<summary>1. Dans l'onglet "Networking", clic droit sur "Networking" puis sur "Add port group" et créez en un avec l'id 0</summary>
 <br>
 
 ![add port group](https://media.discordapp.net/attachments/913185675073970249/1156939054416404540/image.png?ex=6516caf5&is=65157975&hm=968499a4b4883f34bd088ef77f0cfdf15fe472dd003134b6a531a4c9e48bd0d2&=&width=1177&height=662)
@@ -133,34 +135,46 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 </details>
 
 <details>
-<summary>2. Dans les paramètres d'un VM (server ou client), ajoute le nouveau port group par un nouveau adaptateur réseau.</summary>
+<summary>2. Dans les paramètres d'un VM (server ou client), changez le "Network adapter 1" par le port groupe créé.</summary>
 <br>
 
 ![link to PG](https://cdn.discordapp.com/attachments/1155896485267906643/1160896513992568923/image.png?ex=65365421&is=6523df21&hm=b053a9a044357862e2dcb20da199e3fe44218d837995464f32dfe49c63787280&)
+
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/530c8ce8-1d3f-4f3b-87b2-cd5e9d7e152f)
+
 </details>
 
-3. Crée un deuxième port group.
+3. Crée un deuxième port group. avec un id différent.
 
-3. Dans les paramètres de l'autre VM, ajoute le deuxième nouveau port group par un nouveau adaptateur réseau.
+3. Dans les paramètres de l'autre VM, changez le "Network adapter" par le port group créé lors de l'étape précédente.
 
 4. Créez une 3eme VM qui s'appelle "VM Bridge" qui se trouve dans le port group natif.
 
 5. Testez la connexion entre le VM Client et le VM Server par le VM Bridge.
 
-### SI LES ADRESSES IP NE SONT PAS PRÉSENTS DANS CHAQUE VM:
+### SI LES ADRESSES IP NE SONT PAS PRÉSENTS DANS CHAQUE VM OU SI LA CONNEXION NE MARCHE PAS:
 
 <details>
 <summary>6. Pour chaque VM, il faut configurer manuellement son adresse IP:</summary>
 <br>
 
-en créant ou modifiant le fichier de configuration `/etc/sysconfig/network-scripts/ifcfg-[adapter]`
+En créant ou modifiant le fichier de configuration `/etc/sysconfig/network-scripts/ifcfg-[adapter]`
 
 ![fichier exemple](https://cdn.discordapp.com/attachments/1155896485267906643/1160889813449322496/image.png?ex=65364de3&is=6523d8e3&hm=592072f11f2a101c17f0f77e83d6a23f6c0e9d84c86eabc8c124585d0054e071&)
 </details>
 
-7. Pour chaque VM, il faut lancer `systemctl restart network` pour sauvegarder les modifications.
+7. Entrez dans chaque machine (client, bridge et server) et écrivez la commande `systemctl restart network` pour sauvegarder les modifications.
 
 8. Repasse sur étape 5.
+
+### Configuration finale (exemple)
+
+<details>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/04145aa4-ac74-4246-a5de-adae0743a788)
+
+</details>
 
 # Ressources utiles
 
