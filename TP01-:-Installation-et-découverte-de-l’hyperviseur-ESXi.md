@@ -166,3 +166,4 @@ en créant ou modifiant le fichier de configuration `/etc/sysconfig/network-scri
 
 * [How to Configure CentOS Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings)
 * [Adding VLAN Interface in CentOS/Fedora/RHEL](https://woshub.com/add-vlan-interface-centos-fedora-rhel/)
+* [Deploy VLANs with VMWare](https://support.us.ovhcloud.com/hc/en-us/articles/360002411530-How-to-Deploy-VLANs-with-VMware-ESXi-6-5)
