@@ -1,4 +1,6 @@
 Welcome to the Admin_reseau wiki of Cruz Gabrielle and Misson Oscar !  
+<br>
+
 This wiki has been established specifically for our network administration course.
 
 
