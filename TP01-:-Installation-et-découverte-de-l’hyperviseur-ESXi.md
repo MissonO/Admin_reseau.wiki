@@ -122,7 +122,6 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 
 12. Recommencez [l'installation de Centos](https://github.com/MissonO/Admin_reseau/wiki/TP01-:-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi#installation-des-machines-virtuelles-centos) afin de créer une machine virtuelle client (Centos client)
 
-13. Recommencez [l'installation de Centos](https://github.com/MissonO/Admin_reseau/wiki/TP01-:-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi#installation-des-machines-virtuelles-centos) afin de créer une machine virtuelle bridge (Centos bridge)
 
 # Configuration de vSwitch et installation de troisième VM
 
