@@ -139,11 +139,3 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 
 * [How to Configure CentOS Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings)
 * [Adding VLAN Interface in CentOS/Fedora/RHEL](https://woshub.com/add-vlan-interface-centos-fedora-rhel/)
-
-### Template
-
-<details>
-<summary>Template</summary>
-<br>
-Template
-</details>
