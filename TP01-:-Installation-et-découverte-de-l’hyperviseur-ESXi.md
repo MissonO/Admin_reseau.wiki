@@ -12,7 +12,7 @@ Avant de commencer il faut télécharger ces différents fichiers ISO, ils se tr
 <summary>1. Ouvrir VMware ou tout autre outil de virtualisation</summary>
 <br>
 
-Si vous n'avez aucun outil de virtualisation d'installé, vous pouvez télécharger [VMware Workstation](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
+Si vous n'avez aucun outil de virtualisation d'installé, vous pouvez télécharger [VMware Workstation](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html) et vous créer un compte avec vos informations personnelles.
 </details>
 
 <details>
