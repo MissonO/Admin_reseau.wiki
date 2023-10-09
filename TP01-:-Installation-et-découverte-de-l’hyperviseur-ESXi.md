@@ -51,6 +51,14 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 
 3. Lancez l'hyperviseur
 
+<details>
+<summary>4. Configurez l'adressage ip de l'hyperviseur via la touche F2</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/67c33791-fada-4bb6-a7e1-27499fcf6e26)
+
+</details>
+
 # Installation des machines virtuelles Centos 
 
 1. Une fois l'étape [Installation de l'hyperviseur ESXI](https://github.com/MissonO/Admin_reseau/wiki/TP01-%3A-Installation-et-d%C3%A9couverte-de-l%E2%80%99hyperviseur-ESXi/_edit#installation-de-lhyperviseur-esxi) réalisée, ouvrir son navigateur à l'adresse IP indiquée sur l'hyperviseur et entrer ses identifiants
