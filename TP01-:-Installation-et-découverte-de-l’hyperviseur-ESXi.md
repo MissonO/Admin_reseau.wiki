@@ -135,7 +135,7 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 
 5. Testez la connexion entre le VM Client et le VM Server par le VM Bridge.
 
-# Ressources 
+# Ressources utiles
 
 * [How to Configure CentOS Network Settings](https://phoenixnap.com/kb/configure-centos-network-settings)
 * [Adding VLAN Interface in CentOS/Fedora/RHEL](https://woshub.com/add-vlan-interface-centos-fedora-rhel/)
