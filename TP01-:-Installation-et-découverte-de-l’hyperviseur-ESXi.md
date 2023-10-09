@@ -8,7 +8,12 @@ Avant de commencer il faut télécharger ces différents fichiers ISO, ils se tr
 
 # Installation de l'hyperviseur ESXI
 
-1. Ouvrir VMware
+<details>
+<summary>1. Ouvrir VMware ou tout autre outil de virtualisation</summary>
+<br>
+
+Si vous n'avez aucun outil de virtualisation d'installé, vous pouvez télécharger [VMware Workstation](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
+</details>
 
 <details>
 <summary>2. Créer la machine virtuelle de l'hyperviseur à partir de l'iso récupéré</summary>
