@@ -133,15 +133,34 @@ _(Si la machine ne se lance pas, vérifier que l'hyperV est bien désactivé ave
 </details>
 
 <details>
-<summary>Move VM to created port group</summary>
+<summary>2. Dans les paramètres d'un VM (server ou client), ajoute le nouveau port group par un nouveau adaptateur réseau.</summary>
 <br>
 
-![link to PG](https://cdn.discordapp.com/attachments/913185675073970249/1156943601415225414/image.png?ex=6516cf31&is=65157db1&hm=5a296df26ce549dcc75520267f93b38dd87433ecc43588072f151c72dd88d0d3&)
+![link to PG](https://cdn.discordapp.com/attachments/1155896485267906643/1160896513992568923/image.png?ex=65365421&is=6523df21&hm=b053a9a044357862e2dcb20da199e3fe44218d837995464f32dfe49c63787280&)
 </details>
+
+3. Crée un deuxième port group.
+
+3. Dans les paramètres de l'autre VM, ajoute le deuxième nouveau port group par un nouveau adaptateur réseau.
 
 4. Créez une 3eme VM qui s'appelle "VM Bridge" qui se trouve dans le port group natif.
 
 5. Testez la connexion entre le VM Client et le VM Server par le VM Bridge.
+
+### SI LES ADRESSES IP NE SONT PAS PRÉSENTS DANS CHAQUE VM:
+
+<details>
+<summary>6. Pour chaque VM, il faut configurer manuellement son adresse IP:</summary>
+<br>
+
+en créant ou modifiant le fichier de configuration `/etc/sysconfig/network-scripts/ifcfg-[adapter]`
+
+![fichier exemple](https://cdn.discordapp.com/attachments/1155896485267906643/1160889813449322496/image.png?ex=65364de3&is=6523d8e3&hm=592072f11f2a101c17f0f77e83d6a23f6c0e9d84c86eabc8c124585d0054e071&)
+</details>
+
+7. Pour chaque VM, il faut lancer `systemctl restart network` pour sauvegarder les modifications.
+
+8. Repasse sur étape 5.
 
 # Ressources utiles
 
