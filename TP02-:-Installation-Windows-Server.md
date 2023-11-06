@@ -1,3 +1,69 @@
+### Accès à l'ESXi
+
+<details>
+<summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
+<br>
+Template
+</details>
+
+<details>
+<summary>2. Aller sur la page [https://hyp04.lssystem.be](https://hyp04.lssystem.be), se connecter avec ses identifiants en choisissant le realm "labo"</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/d03355de-bef5-432c-b064-61dfafb0c1c9)
+</details>
+
+<details>
+<summary>3. Démarrer la machine 4401 et accéder à la console via le bouton "console"</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/6fa68e3a-2bdf-4cd9-af11-5af00a289f76)
+
+</details>
+
+<details>
+<summary>4. Se connecter avec le login "root" et le password donné dans la console</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/9c0d7fe7-a7bb-421a-88e7-9a4c1584eddc)
+</details>
+
+<details>
+<summary>6. Accéder à la configuration avec la touche F2, accéder à "Configure Managment Network" et changer la configuration ip avec les infos données </summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/892837ee-b426-418d-aa0e-d2a07dfde82e)
+</details>
+
+<details>
+<summary>7. Se connecter à l'adresse ip de la vm sur un navigateur (172.31.204.40) et entrer les logins d'authentification pour arriver sur la page de gestion</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/d3fa8175-6790-47d6-a7ba-e7e19bf0c6cc)
+</details>
+
+
+### Modifier hostname et iqn
+
+<details>
+<summary>1. Aller dans l'onglet "Gérer" de l'hôte, puis dans "Service" et démarrer le TSM-SSH</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/4525c8bd-5140-46c2-8fbc-3a7177142204)
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
 1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
 > Une Organisational Unit (OU), en français "Unité d'Organisation", est une unité de conteneur dans un annuaire Active Directory (AD). Elle sert à organiser et hiérarchiser les objets (tels que les utilisateurs, ordinateurs, groupes et autres ressources) au sein d'un domaine AD. Les OUs permettent de regrouper les objets en fonction de leur rôle, département, emplacement géographique ou toute autre logique organisationnelle. Elles facilitent l'application de politiques et de paramètres spécifiques à des groupes d'objets similaires.
 2. Qu’est-ce qu’une GPO? A quoi ça sert?
