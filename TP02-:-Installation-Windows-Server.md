@@ -53,17 +53,6 @@ Template
 
 </details>
 
-
-
-
-
-
-
-
-
-
-
-
 1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
 > Une Organisational Unit (OU), en français "Unité d'Organisation", est une unité de conteneur dans un annuaire Active Directory (AD). Elle sert à organiser et hiérarchiser les objets (tels que les utilisateurs, ordinateurs, groupes et autres ressources) au sein d'un domaine AD. Les OUs permettent de regrouper les objets en fonction de leur rôle, département, emplacement géographique ou toute autre logique organisationnelle. Elles facilitent l'application de politiques et de paramètres spécifiques à des groupes d'objets similaires.
 2. Qu’est-ce qu’une GPO? A quoi ça sert?
@@ -81,3 +70,32 @@ Universal : Il est utilisé pour attribuer des autorisations sur des ressources 
 Distribution Group (Groupe de Distribution) : Il est principalement utilisé pour envoyer des messages à un groupe de destinataires sans attribuer de droits d'accès. Il ne peut pas être utilisé pour définir des autorisations sur des ressources.
 
 Ces deux types de groupes permettent d'organiser les utilisateurs et les ordinateurs de manière logique et de faciliter la gestion des autorisations et des communications au sein de l'infrastructure informatique.
+
+<details>
+<summary>2. Etablissez une connection SSH à votre hote ESX.</summary>
+<br>
+Template
+</details>
+
+<details>
+<summary>3. Changez le nom d’hote au moyen de la commande suivante*:</summary>
+<br>
+
+`esxcli system hostname set --host=[hostname]`
+</details>
+
+<details>
+<summary>4. Changez le nom iqn de votre esx au moyen de la commande suivante*:</summary>
+<br>
+
+esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:
+[hostname]:1013172761:64
+</details>
+
+<details>
+<summary>5. Stoppez le service TSH SSH</summary>
+<br>
+Template
+</details>
+
+Pour toute instance de `*` dans les instructions, il faut remplacez [hostname] par le nom de votre esx.
