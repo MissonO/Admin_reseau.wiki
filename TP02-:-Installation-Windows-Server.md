@@ -1,4 +1,4 @@
-### Accès à l'ESXi
+## Accès à l'ESXi
 
 <details>
 <summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
@@ -43,7 +43,7 @@ Template
 </details>
 
 
-### Modifier hostname et iqn
+## Modifier hostname et iqn
 
 <details>
 <summary>1. Aller dans l'onglet "Gérer" de l'hôte, puis dans "Service" et démarrer le TSM-SSH</summary>
@@ -82,7 +82,7 @@ Template
 
 Pour toute instance de `*` dans les instructions, il faut remplacez [hostname] par le nom de votre esx.
 
-### Configuration réseau de l’ESXi
+## Configuration réseau de l’ESXi
 
 <details>
 <summary>1. Dans la configuration réseau de l’ESXi, remplacez l'ID du port group VMs par l'ID de VLAN attribué.</summary>
@@ -101,7 +101,7 @@ SAN avec l’adresse IP de la colonne “ESX1 SAN IP”(</summary>
 ![vmk2 settings](https://cdn.discordapp.com/attachments/1160935712858853418/1171105001867841678/image.png?ex=655b7786&is=65490286&hm=eae1ce723b125e7fb902942abeff18b603c335041bde45b63fd85a6b00ff8af2&)
 </details>
 
-### Configuration du stockage distant
+## Configuration du stockage distant
 Pour pouvoir créer des VMs, il faut configurer un datastore pour stockers les fichiers de configuration et les fichiers de disques des machines. Dans ce cas, nous utilisons un SAN distant qu'on peut accèder via le protocole iSCSI.
 
 <details>
@@ -141,12 +141,45 @@ Password: `superIscsiSecret`
 
 </details>
 
-### Installation d'un Windows Server
+## Installation et Configuration d'un Windows Server
 
-### Installation des autres VMs
+### Installation de Windows Server
 
+<details>
+<summary>1. Creez un nouveau VM avec ces attributs:</summary>
+<br>
 
-### Questions
+* 2 coeurs
+* 2 Go de RAM
+* 50 Go de diques
+
+sur base de cet ISO: `SERVER_EVAL_x64FRE_en-us.iso`
+
+Dans notre cas, nous utilisons le Windows Server 2022.
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/58d71afb-5539-47ba-a874-09a77555cd08)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/37df1acb-6d7a-4b3d-9a68-a3710ecc4b0c)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/030e5173-5fcb-4718-834d-93f6eec51c4d)
+
+</details>
+
+<details>
+<summary>2. Configurez le server avec l'option `Desktop Experience`.</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/36b4a82b-0814-48af-a371-48da6b8bafbc)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/b9d30e8d-44b6-4e94-bc88-79a1a4b56062)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/680f6fd3-af69-49ea-aa96-9cf95d4ba40e)
+
+</details>
+
+## Installation des autres VMs
+
+## Questions
 
 1. Qu’est ce qu’une Organisational Unit (OU)? A quoi ça sert?
 > Une Organisational Unit (OU), en français "Unité d'Organisation", est une unité de conteneur dans un annuaire Active Directory (AD). Elle sert à organiser et hiérarchiser les objets (tels que les utilisateurs, ordinateurs, groupes et autres ressources) au sein d'un domaine AD. Les OUs permettent de regrouper les objets en fonction de leur rôle, département, emplacement géographique ou toute autre logique organisationnelle. Elles facilitent l'application de politiques et de paramètres spécifiques à des groupes d'objets similaires.
