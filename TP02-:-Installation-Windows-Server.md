@@ -143,7 +143,7 @@ Password: `superIscsiSecret`
 
 ## Installation et Configuration d'un Windows Server
 
-### Installation de Windows Server
+### Installation de VM Windows Server
 
 <details>
 <summary>1. Creez un nouveau VM avec ces attributs:</summary>
@@ -178,6 +178,36 @@ Dans notre cas, nous utilisons le Windows Server 2022.
 </details>
 
 ## Installation des autres VMs
+
+### VM Windows (Client)
+
+Il faut suivre les instructions de VM Windows Server pour installer et configurer le poste client.
+
+### VM Linux (Monitoring)
+
+<details>
+<summary>1. Créez un nouveau VM Ubuntu Linux sur le datastore SAN.</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/1333c037-80ad-4c45-9b0c-e77c39135968)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/3927797c-f9ae-43de-811b-c17cf85b7e05)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/c8a31d8b-fb92-4ad3-a421-6601122711a5)
+
+</details>
+
+<details>
+<summary>2. Passez sur le console du VM Linux et configurez le réseau et le profil.</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/54e42b96-d4d2-4b37-b359-9d8d2073be6e)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/9aea9783-74c0-4fe7-9f05-d84de95edd80)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/f91ef83c-c45b-492b-980f-4e8d1ffc9797)
+
+</details>
 
 ## Questions
 
