@@ -70,8 +70,8 @@ Template
 <summary>4. Changez le nom iqn de votre esx au moyen de la commande suivante*:</summary>
 <br>
 
-esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:
-[hostname]:1013172761:64
+`esxcli iscsi adapter set -A vmhba64 -n iqn.1998-01.com.vmware:
+[hostname]:1013172761:64`
 </details>
 
 <details>
@@ -87,14 +87,18 @@ Pour toute instance de `*` dans les instructions, il faut remplacez [hostname] p
 <details>
 <summary>1. Dans la configuration réseau de l’ESXi, remplacez l'ID du port group VMs par l'ID de VLAN attribué.</summary>
 <br>
-Template
+
+![vlan ID](https://cdn.discordapp.com/attachments/1160935712858853418/1171104481186955274/image.png?ex=655b770a&is=6549020a&hm=84a0b08c1f395ce58556c06705f0e37f59bf97e2c67e11380d07ddf8e56da2b2&)
 </details>
 
 <details>
 <summary>2. Dans l’onglet “VMkernel NICs”, configurez le VMKernel attaché au PortGroupe
 SAN avec l’adresse IP de la colonne “ESX1 SAN IP”(</summary>
 <br>
-Template
+
+![nics](https://cdn.discordapp.com/attachments/1160935712858853418/1171104757922930728/image.png?ex=655b774c&is=6549024c&hm=ced376d10aea66164b6f64b0148d513dac4a699b7fba7f117608f8d586fa4426&)
+
+![vmk2 settings](https://cdn.discordapp.com/attachments/1160935712858853418/1171105001867841678/image.png?ex=655b7786&is=65490286&hm=eae1ce723b125e7fb902942abeff18b603c335041bde45b63fd85a6b00ff8af2&)
 </details>
 
 ### Configuration du stockage distant
@@ -103,7 +107,8 @@ Pour pouvoir créer des VMs, il faut configurer un datastore pour stockers les f
 <details>
 <summary>1. Trouvez l'adaptateur iSCSI dans l'onglet `Adaptateurs` dans le menu `Stockage` d'ESXi.</summary>
 <br>
-Template
+
+![location](https://cdn.discordapp.com/attachments/1160935712858853418/1171105433247817780/image.png?ex=655b77ed&is=654902ed&hm=c1a5e21a27dcccdfc11629b7657beda103f4c174063c4f66053b3a478178aab2&)
 </details>
 
 <details>
@@ -113,18 +118,27 @@ Template
 Login Details
 > Login: ID du groupe
 Password: `superIscsiSecret`
+
+![chap](https://cdn.discordapp.com/attachments/1160935712858853418/1171105705625927790/image.png?ex=655b782e&is=6549032e&hm=524d1861a2552ace6fe73922db630e991b0e815dfd978ea4b26bafb57bc0d3c1&)
 </details>
 
 <details>
 <summary>3. Changez le `dynamic target` de l'adaptateur pour pointer sur l'adresse IP de TrueNAS.</summary>
 <br>
-Template
+
+![dynamic target](https://cdn.discordapp.com/attachments/1160935712858853418/1171115526261579836/image.png?ex=655b8153&is=65490c53&hm=bf511d122ce0d7edd9cf2e357556218957c42ab0fafc1e377ce6581106597cdd&)
 </details>
 
 <details>
 <summary>4. Créez un nouveau datastore sur l'espace de stockage du TrueNAS.</summary>
 <br>
-Template
+
+![select storage](https://cdn.discordapp.com/attachments/1160935712858853418/1171114163343478784/image.png?ex=655b800e&is=65490b0e&hm=a4378fd63278918f270e54c9e0bdbef8387c514a83ae5885c925a6fa11265e97&)
+
+![image](https://cdn.discordapp.com/attachments/1160935712858853418/1171114396848750612/image.png?ex=655b8046&is=65490b46&hm=324270c1bd7a2e22ab1277081444f3c34bf99eb586089758b0dbb01ad1433670&)
+
+![image](https://cdn.discordapp.com/attachments/1160935712858853418/1171114396848750612/image.png?ex=655b8046&is=65490b46&hm=324270c1bd7a2e22ab1277081444f3c34bf99eb586089758b0dbb01ad1433670&)
+
 </details>
 
 ### Installation d'un Windows Server
