@@ -101,25 +101,28 @@ Template
 Pour pouvoir créer des VMs, il faut configurer un datastore pour stockers les fichiers de configuration et les fichiers de disques des machines. Dans ce cas, nous utilisons un SAN distant qu'on peut accèder via le protocole iSCSI.
 
 <details>
-<summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
+<summary>1. Trouvez l'adaptateur iSCSI dans l'onglet `Adaptateurs` dans le menu `Stockage` d'ESXi.</summary>
 <br>
 Template
 </details>
 
 <details>
-<summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
+<summary>2. Changez `CHAP authentication` pour utiliser CHAP.</summary>
+<br>
+
+Login Details
+> Login: ID du groupe
+Password: `superIscsiSecret`
+</details>
+
+<details>
+<summary>3. Changez le `dynamic target` de l'adaptateur pour pointer sur l'adresse IP de TrueNAS.</summary>
 <br>
 Template
 </details>
 
 <details>
-<summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
-<br>
-Template
-</details>
-
-<details>
-<summary>1. Se connecter au vpn openVPN avec ses identifiants</summary>
+<summary>4. Créez un nouveau datastore sur l'espace de stockage du TrueNAS.</summary>
 <br>
 Template
 </details>
