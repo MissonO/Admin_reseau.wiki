@@ -177,6 +177,56 @@ Dans notre cas, nous utilisons le Windows Server 2022.
 
 </details>
 
+<details>
+<summary>3. Configurez le server et installez les outils décrites: </summary>
+<br>
+
+<details>
+<summary>3a. VMWare Tools </summary>
+<br>
+
+</details>
+
+<details>
+<summary>3b. Changez le nom de serveur avec une convention cohérente.</summary>
+<br>
+
+</details>
+
+<details>
+<summary>3c. Configurez le bon fuseau horaire. </summary>
+<br>
+
+</details>
+
+<details>
+<summary>3d. Configurez l'adressage IP statique.</summary>
+<br>
+
+</details>
+
+<details>
+<summary>3e. Configurez les rôles et "features" accompagnants du serveur.</summary>
+<br>
+
+</details>
+
+<details>
+<summary>3f. Promouvoir le serveur en tant que Domain Controller. </summary>
+<br>
+
+</details>
+
+3g. Redémarrez le serveur.
+
+<details>
+<summary>3h. Vérifiez l'installation par les commandes `dcdiag` et `dcdiag /test:DNS` dans l'invite de commandes. </summary>
+<br>
+
+</details>
+
+</details>
+
 ## Installation des autres VMs
 
 ### VM Windows (Client)
