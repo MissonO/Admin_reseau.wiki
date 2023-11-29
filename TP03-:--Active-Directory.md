@@ -122,6 +122,8 @@ Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher 
 * Group scope in active Directory. (2022, 19 octobre). https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/
 * What are active directory groups ? - IT Glossary | SolarWinds. (s. d.). https://www.solarwinds.com/resources/it-glossary/active-directory-groups
 * Harrington, D. (2023, 12 juin). Group Policy Objects (GPOs) : How They Work & Configuration Steps. Varonis. https://www.varonis.com/blog/group-policy-objects
+* How to configure NTP Server in Active Directory, step by step - Renan Rodrigues. (2018, 15 mai). Renan Rodrigues. https://www.renanrodrigues.com/post/how-to-configure-ntp-server-in-active-directory-step-by-step
+
 
 # Template
 
