@@ -86,10 +86,35 @@ Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher 
 ### Affiche de group créé qui a réussi à ajouter l'user créé
 ![image](https://github.com/MissonO/Admin_reseau/assets/47248597/9c07e96d-89a2-419e-8509-688ea84b5799)
 
+</details>
+
+### Retourne vers le poste client Windows
+
+<details>
+<summary>6. Configurez-lui le serveur AD comme serveur DNS.</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/5bcffc73-5d0e-46e5-bd0e-ec21191ef1b2)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/f630eaab-967d-456a-830a-85bf4153f68c)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/106dc489-7711-4b2e-a4b2-b21a756e823c)
 
 </details>
 
+<details>
+<summary>7. Ajouter ce serveur dans l'OU `computers` dans le console ADUC du serveur.</summary>
+<br>
 
+</details>
+
+<details>
+<summary>8. Vérifiez que le compte admin du domaine peut se connecter au poste client. </summary>
+<br>
+
+</details>
+
+# Gestion de domaine
+
+# Scripting
 
 # Bibliographie
 
