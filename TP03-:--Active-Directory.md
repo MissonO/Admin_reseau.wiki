@@ -123,7 +123,7 @@ Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher 
 * What are active directory groups ? - IT Glossary | SolarWinds. (s. d.). https://www.solarwinds.com/resources/it-glossary/active-directory-groups
 * Harrington, D. (2023, 12 juin). Group Policy Objects (GPOs) : How They Work & Configuration Steps. Varonis. https://www.varonis.com/blog/group-policy-objects
 * How to configure NTP Server in Active Directory, step by step - Renan Rodrigues. (2018, 15 mai). Renan Rodrigues. https://www.renanrodrigues.com/post/how-to-configure-ntp-server-in-active-directory-step-by-step
-
+* Xelu. (2023, 31 mai). Windows Time Service Tools and Settings. Microsoft Learn. https://learn.microsoft.com/en-us/windows-server/networking/windows-time-service/windows-time-service-tools-and-settings?tabs=config
 
 # Template
 
