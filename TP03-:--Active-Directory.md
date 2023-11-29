@@ -1,1 +1,106 @@
-...
+# Gestion de l'AD avec la console ADUC
+
+<details>
+<summary>1. Ouvrez la console `Active Directory Users and Computers` par l'onglet `Tools`.</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/a9871b4c-f353-46c0-8d9a-722a827bc005)
+
+</details>
+
+<details>
+<summary>2. Créez trois nouvelle Organizational Units qui fonctionnent comme: users, groups, et computers.</summary>
+<br>
+
+Les `Organizational Units` servent commes répertoires d'objets, en possedant une structure hiérarchique. Une OU peut contenir soit des objets, soit des autres OUs.
+
+### Icon qui permet la création d'une OU
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/d5647e5b-fec5-4cf9-8402-be41a1687203)
+
+### Exemple d'un pop-up de création d'une OU (exemple pour les Users)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/8c261538-b45b-4721-8878-0bc6b80765e3)
+
+Nous utilisons cette convention de nommage car le root de DC contient déjà un conteneur Users - un conteneur est un structure non-hiérarchique - qui n'est pas très pratique. Cette convention est utilisé également pour les OUs groupes et ordinateurs.
+
+</details>
+
+<details>
+<summary>3. Créez un nouveau user.</summary>
+<br>
+
+### Icon pour créer un nouveau user
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/a383fee8-a1a2-4476-a31a-49f01ea79c89)
+
+### Exemple avec Gabrielle comme nouveau user
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/c2cc389a-f8f4-45a5-84a9-73dae0dceb5e)
+
+### Page pour mot de passe
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/a814c384-c16a-4eb4-8732-6d5d121c1376)
+
+La première option `user password change at next log-on` est automatiquement activée, et nous allons le laisser pour la création d'user. Ceci peut être activé au futur en cas de problème de sécurité pour cet user. Pour permettre l'user à connecter à son compte, il faut donner le mot de passe initial mis dans ce console. 
+
+Pour les autres options:
+* Si le `cannot change password` est activé, l'user ne peut pas changer son PW.
+* Si `no expiration` est activé, il n'y aucun limite d'expiration pour le PW d'user, qui peut poser des problèmes de sécurité.
+* Si `account disabled` est activé, l'user ne peut pas connecter avec son compte.
+
+### Troisième page
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/a12ac566-46d4-41f8-a421-a60ef2d9ab63)
+
+Cette erreur apparaît si le mot de passe n'est pas assez fort:
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/d257efb9-e997-472c-94ac-ce66cc9e010b)
+
+</details>
+
+<details>
+<summary>4. Créez un nouveau groupe.</summary>
+<br>
+
+### Icon pour créer un nouveau groupe
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/6d6dfe2a-5845-47f4-b8e2-830fab604a05)
+
+### Premier console
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/13a5d6bd-54cb-4191-850b-add8798b705f)
+
+Nous avons utilisé `3TL1-6_Students` comme nom du group pour refléter notre group en Admin 3.
+
+Nous pouvons utiliser le type de groupe `Universal`, mais la convention de dénomination du groupe suggère un groupe spécifique d'étudiants et non pas tous les étudiants de la classe Admin-3, nous pouvons donc le simplifier à une échelle `Global` ou `Domain Local`. 
+L'un ou l'autre fonctionne dans ce cas.
+
+J'ai choisi d'utiliser le type de groupe Global, car tous les membres de 3TL1-6 auront des permissions similaires et la nature des exercices nécessitera une certaine fréquence de mises à jour régulières.
+
+Quant au type de groupe, `Security` sera utilisé pour simplifier la gestion de l'accès des utilisateurs.
+
+</details>
+
+<details>
+<summary>5. Ajoutez l'user créé dans le group créé.</summary>
+<br>
+
+### Console pour ajouter l'user
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/7ae5f447-1502-4b92-8a20-9e09d32ce3a2)
+
+Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher le group.
+
+### Affiche de group créé qui a réussi à ajouter l'user créé
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/9c07e96d-89a2-419e-8509-688ea84b5799)
+
+
+</details>
+
+
+
+# Bibliographie
+
+* Taryntaylor. (2023, 11 avril). & # 8220 ; User must change password at next Logon& # 8221 ; feature in Active Directory. Specops Software. https://specopssoft.com/blog/user-must-change-password-at-next-logon-feature-in-active-directory/
+* Group scope in active Directory. (2022, 19 octobre). https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/
+* What are active directory groups ? - IT Glossary | SolarWinds. (s. d.). https://www.solarwinds.com/resources/it-glossary/active-directory-groups
+
+# Template
+
+<details>
+<summary>Template</summary>
+<br>
+
+</details>
