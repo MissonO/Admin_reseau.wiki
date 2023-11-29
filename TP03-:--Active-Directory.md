@@ -121,6 +121,7 @@ Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher 
 * Taryntaylor. (2023, 11 avril). & # 8220 ; User must change password at next Logon& # 8221 ; feature in Active Directory. Specops Software. https://specopssoft.com/blog/user-must-change-password-at-next-logon-feature-in-active-directory/
 * Group scope in active Directory. (2022, 19 octobre). https://blog.netwrix.com/2022/10/19/group-scope-in-active-directory/
 * What are active directory groups ? - IT Glossary | SolarWinds. (s. d.). https://www.solarwinds.com/resources/it-glossary/active-directory-groups
+* Harrington, D. (2023, 12 juin). Group Policy Objects (GPOs) : How They Work & Configuration Steps. Varonis. https://www.varonis.com/blog/group-policy-objects
 
 # Template
 
