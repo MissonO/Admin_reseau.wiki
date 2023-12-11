@@ -24,3 +24,34 @@
 
 </details>
 
+<details><summary>Configurer un dossier partagé dans l'active directory qui puisse être modifié par les membres du groupe HR</summary>
+
+<br>
+
+</details>
+
+<details><summary>Dans ce dossier partagé, ajouter les fichiers creation.csv et suppression.csv</summary>
+
+<br>
+
+</details>
+
+<details><summary>Créer une GPO qui crée automatiquement un disque réseau U et qui est associé au dossier partagé aux membres du groupe HR</summary>
+
+<br>
+
+</details>
+
+### Exécution automatique du script
+
+<details><summary>Vérifier que les scripts fonctionnent</summary>
+
+<br>
+
+</details>
+
+<details><summary>Configurer l'active directory pour que les scripts soient lancés automatiquement</summary>
+
+<br>
+
+</details>
