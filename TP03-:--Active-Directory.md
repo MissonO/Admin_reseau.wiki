@@ -125,6 +125,53 @@ Cliquez sur Next jusqu'à la fin du Wizard d'installation et puis Finish
 
 # Gestion de domaine
 
+<details><summary>Dans votre serveur, ouvrez le Group Policy Management</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/5b4921e1-2e73-4cde-9824-cd529ca4d44e)
+
+</details>
+<details><summary>Naviguez jusqu'à vos OU créés précédemment et faites clic droit et "Create a GPO in this domain and link it here"</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/ca7319eb-ea15-472a-976e-bbf6de00bebf)
+
+</details>
+<details><summary>Nommez votre GPO puis cliquez sur edit et configurez le ntp client</summary>
+<br>
+Allez dans Computer Configuration > Polities > Administrative Templates > System > Windows Time Services > Time Providers > Configure Windows NTP Client
+
+</details>
+<details><summary>Puis vous pouvez lier cette GPO aux autres OU créés en faisant un clic droit link an existing GPO</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/d62fd79b-e2da-4f64-94dc-54ae039b7930)
+
+
+</details>
+<details><summary>Pour activer une politique de mots de passe, éditez votre GPO et allez dans Policies > Windows Settings > Security Settings > Account Policies > Password Policy et activez les politiques de votre choix</summary>
+<br>
+
+Par exemple, choisissez une longueur minimale de mot de passe et une vérification de complexité
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/20167174-31c9-4dd5-a13d-171c7368529e)
+
+</details>
+<details><summary>Activez le remote desktop sur votre serveur</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/e6b4fde0-2fd5-4fe8-acc1-f514d2c770a9)
+
+
+</details>
+<details><summary>Retournez dans le Local Group Policy Edit</summary>
+<br>
+computer Configuration > Administrative Template > Windows component > Remote Desktop Services > Remote Destop Session Host > Connections > Allow users to connect remotely by using Remote Desktop Services et Actuvez le.
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/f7642259-58c6-48a2-9917-1ab3a0013f5c)
+
+
+
 # Scripting
 
 # Bibliographie
