@@ -103,6 +103,17 @@ Il faut mettre le nom du groupe dans le textbox de `object names` pour chercher 
 <details>
 <summary>7. Ajouter ce serveur dans l'OU `computers` dans le console ADUC du serveur.</summary>
 <br>
+Ouvrez le menu DHCP du Server Manager et faites clic droit sur le serveur affiché et ouvrez DHCP Manager.
+
+Dans le manager, cliquez sur WindowsServer>Ipv4>More Actions>New Scope
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/c07b44a7-02f4-4571-94be-e72216316a6c)
+
+Cliquez sur Next puis donnez un nom et une description à votre dhcp pool et donnez lui le range d'adressage : 
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/f937f742-7748-4cd3-b6e2-25d9036803c4)
+
+Cliquez sur Next jusqu'à la fin du Wizard d'installation et puis Finish
+
 
 </details>
 
