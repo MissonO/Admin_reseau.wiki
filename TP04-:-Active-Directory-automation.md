@@ -198,8 +198,15 @@ New > Folder</summary>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/09b5bb51-6cbb-4ed5-affc-10633b6dbb83)
 
+* Le script de la tâche est trouvable [ici](https://github.com/MissonO/Admin_reseau/blob/main/createAndSupp.ps1) et appelle ces deux scripts [createNewUserCsv.ps1](https://github.com/MissonO/Admin_reseau/blob/main/createNewUserCsv.ps1) et [deactivateUserCsv.ps1](https://github.com/MissonO/Admin_reseau/blob/main/deactivateUserCsv.ps1)
+
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/4f1b21d6-7f18-4e5a-b8df-2fafcb3e92f3)
 
 </details>
 
 </details>
+
+## Bibliographie 
+
+* [How to Map Network Drives With Group Policy](https://activedirectorypro.com/map-network-drives-with-group-policy/)
+* [How to Set Up Windows Serfver for File Sharing](https://www.nakivo.com/blog/create-file-share-windows-server/)
