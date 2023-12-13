@@ -181,5 +181,25 @@ New > Folder</summary>
 <details><summary>Configurer l'active directory pour que les scripts soient lancés automatiquement</summary>
 
 <br>
+<details><summary>Ouvrez le Task Scheduler et cliquez sur Create a Basic Task</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/2b3e6c15-d14e-4dd4-8fe6-3a8764fba423)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/123c5049-db76-420b-8759-f5316b16e93a)
+
+</details>
+<details><summary>Configurez votre tâche</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/6263a45f-498b-41b5-b9f1-95abe60a9abc)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/1349e513-ba38-4cde-aa05-ebc5977db8c8)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/09b5bb51-6cbb-4ed5-affc-10633b6dbb83)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/4f1b21d6-7f18-4e5a-b8df-2fafcb3e92f3)
+
+</details>
 
 </details>
