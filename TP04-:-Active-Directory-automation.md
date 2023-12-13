@@ -154,6 +154,16 @@ New > Folder</summary>
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/92408eae-b1f2-4f56-812c-c3b764618337)
 
 </details>
+<details><summary>Vous pouvez vérifier que l'update a fonctionné en ouvrant l'event viewer de votre machine et naviguez jusque Windows Logs > System et cherchez un event avec Group Policy</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/51a00458-a9bd-4303-9de4-a0a82d3bab56)
+
+</details>
+<details><summary>Ensuite allez sur votre client et connectez vous avec l'utilisateur de HR et vérifiez que vous avez un disque U</summary>
+<br>
+
+</details>
 </details>
 
 
