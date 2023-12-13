@@ -53,6 +53,9 @@ New > Folder</summary>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/9c0fd0fc-7510-4f93-962f-8cfb0a5a1969)
 
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/d77227d3-f353-46d6-b5c6-14d4dbc4f023)
+
+
 
 </details>
 <details><summary>Ajoutez le groupe HR et changez les permissions en Read/Write afin que les utilisateurs du groupe puissent modifier</summary>
