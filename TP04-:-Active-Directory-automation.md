@@ -119,7 +119,7 @@ New > Folder</summary>
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/527901b3-3527-4bc7-8b01-ebe5f2155265)
 
 </details>
-<detail><summary>Naviguez jusque Drive Maps (User Configuration > Preferences > Windows Settings > Drive Maps)</summary>
+<details><summary>Naviguez jusque Drive Maps (User Configuration > Preferences > Windows Settings > Drive Maps)</summary>
 <br>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/c41a6501-f81e-4589-9f10-93c1753bb083)
