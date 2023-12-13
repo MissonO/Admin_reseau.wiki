@@ -80,7 +80,7 @@ New > Folder</summary>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/1efb00cc-0758-4ae3-9946-3bb77add456c)
 
-
+</details>
 </details>
 <details><summary>Ouvrez le bloc note et créez les fichier creation.csv et suppression.csv. Enregistrez les dans votre dossier partagé</summary>
 <br>
@@ -93,14 +93,10 @@ New > Folder</summary>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/22a0eab5-f8f6-42b9-8383-82bf41df46d0)
 
-
-
-
 </details>
 
 
 <details><summary>Créer une GPO qui crée automatiquement un disque réseau U et qui est associé au dossier partagé aux membres du groupe HR</summary>
-
 <br>
 
 <details><summary>Ouvrez Group Policy Management</summary>
@@ -108,6 +104,7 @@ New > Folder</summary>
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/cfa32b6d-73bc-4d25-91e4-bfae765b3ab0)
 
 </details>
+
 <details><summary>Faites un clic droit sur le dossier groupes et cliquez sur Create a GPO in this domain, and link it here... Et nommez votre GPO</summary>
 <br>
 
@@ -157,8 +154,8 @@ New > Folder</summary>
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/92408eae-b1f2-4f56-812c-c3b764618337)
 
 </details>
-
 </details>
+
 
 ### Exécution automatique du script
 
