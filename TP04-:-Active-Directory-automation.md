@@ -219,3 +219,4 @@ Pour que la tâche puisse lancer le script pour créer des users, il faut lancer
 * [How to Map Network Drives With Group Policy](https://activedirectorypro.com/map-network-drives-with-group-policy/)
 * [How to Set Up Windows Serfver for File Sharing](https://www.nakivo.com/blog/create-file-share-windows-server/)
 * GPO policy not showing in GPresult /r. (s. d.). The Spiceworks Community. https://community.spiceworks.com/topic/2267993-gpo-policy-not-showing-in-gpresult-r
+* Using WhatIf in PowerShell to test scripts. (2016, 8 février). Pluralsight. https://www.pluralsight.com/blog/software-development/test-powershell-with-whatif
