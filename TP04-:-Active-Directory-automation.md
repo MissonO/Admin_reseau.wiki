@@ -1,3 +1,5 @@
+Auteurs: Oscar Misson et Gabrielle Cruz
+
 ### File Sharing
 
 <details><summary>Ouvrir l'active directory pour les utilisateurs et ordinateurs et aller dans le folder groupes créé précédemment pour ajouter un nouveau groupe</summary>
@@ -181,22 +183,28 @@ New > Folder</summary>
 <details><summary>Configurer l'active directory pour que les scripts soient lancés automatiquement</summary>
 
 <br>
-<details><summary>Ouvrez le Task Scheduler et cliquez sur Create a Basic Task</summary>
+<details><summary>Ouvrez le Task Scheduler et cliquez sur Create Task</summary>
 <br>
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/2b3e6c15-d14e-4dd4-8fe6-3a8764fba423)
 
-![image](https://github.com/MissonO/Admin_reseau/assets/75579209/123c5049-db76-420b-8759-f5316b16e93a)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/cb7773e5-8dca-4ac6-8ba2-a45635ec7733)
 
 </details>
 <details><summary>Configurez votre tâche</summary>
 <br>
 
-![image](https://github.com/MissonO/Admin_reseau/assets/75579209/6263a45f-498b-41b5-b9f1-95abe60a9abc)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/7320b79a-aad9-4af0-b2c7-d40e4b31ac05)
 
-![image](https://github.com/MissonO/Admin_reseau/assets/75579209/1349e513-ba38-4cde-aa05-ebc5977db8c8)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/51ea2f22-dd33-4801-9029-cff685dcfef8)
 
-![image](https://github.com/MissonO/Admin_reseau/assets/75579209/09b5bb51-6cbb-4ed5-affc-10633b6dbb83)
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/c20b6f60-98a4-459a-9440-70188b80b74c)
+
+On peut lancer la tâche par rapport aux certains actions fait par la machine ou l'utilisateur, par exemple lors de connexion ou demarrage du serveur, etc. Dans ce cas, nous allons lancer la tâche dans un horaire spécifique.
+
+![image](https://github.com/MissonO/Admin_reseau/assets/47248597/6bbd8c46-64ec-4af9-867d-228ce73c1ca7)
+
+Pour que la tâche puisse lancer le script pour créer des users, il faut lancer le script crée la TP précedente dans le programme Powershell.
 
 * Le script de la tâche est trouvable [ici](https://github.com/MissonO/Admin_reseau/blob/main/createAndSupp.ps1) et appelle ces deux scripts [createNewUserCsv.ps1](https://github.com/MissonO/Admin_reseau/blob/main/createNewUserCsv.ps1) et [deactivateUserCsv.ps1](https://github.com/MissonO/Admin_reseau/blob/main/deactivateUserCsv.ps1)
 
@@ -210,3 +218,4 @@ New > Folder</summary>
 
 * [How to Map Network Drives With Group Policy](https://activedirectorypro.com/map-network-drives-with-group-policy/)
 * [How to Set Up Windows Serfver for File Sharing](https://www.nakivo.com/blog/create-file-share-windows-server/)
+* GPO policy not showing in GPresult /r. (s. d.). The Spiceworks Community. https://community.spiceworks.com/topic/2267993-gpo-policy-not-showing-in-gpresult-r
