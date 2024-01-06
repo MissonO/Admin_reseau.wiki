@@ -80,3 +80,45 @@
 
 </details>
 
+* Connectez vous sur la console vCenter1 avec vos identifiants labo
+<details><summary>Créez un cluster dans le Datacenter ‘Labo’ et ajoutez-y vos ESX</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/4d534ea2-0311-49c3-8c9d-ab606d0ed449)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/bc6878c7-c9d4-4b74-ba8d-0ff5b9654637)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/3618d42b-7c7c-4974-92a4-b96e87443979)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/58434a4a-04b0-4565-a398-445f2dd875ad)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/b0d004f4-754d-4027-94be-8b8c092b4b95)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/fe4cf52e-9e12-48ab-8bd8-247820d55f9b)
+
+</details>
+<details><summary>Activez le vMotion sur le vmKernel ‘Management Network’</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/cd38c84e-d63f-4515-8233-3d6ea18cfa15)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/634f069b-3d66-46d1-9137-a42cb078d71a)
+
+</details>
+<details><summary>Validez que vous pouvez migrer vos VM d’un hote à l’autre</summary>
+<br>
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/f3255049-e7e0-4371-958e-adfdbab6ddf0)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/11e54f1b-edfa-47a6-81c4-47c6581c1c6b)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/f4427ba5-96b0-4bae-a9c0-11618ae4de87)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/a3b573b9-735d-4f8f-bfb8-8a7a8a252a25)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/61be653f-d420-4114-a20f-53315d9da74f)
+
+![image](https://github.com/MissonO/Admin_reseau/assets/75579209/b4d4f0ec-15ab-422f-b069-af4e757daa59)
+
+</details>
+
