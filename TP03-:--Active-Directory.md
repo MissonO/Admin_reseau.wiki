@@ -169,7 +169,7 @@ Par exemple, choisissez une longueur minimale de mot de passe et une vérificati
 computer Configuration > Administrative Template > Windows component > Remote Desktop Services > Remote Destop Session Host > Connections > Allow users to connect remotely by using Remote Desktop Services et Actuvez le.
 
 ![image](https://github.com/MissonO/Admin_reseau/assets/75579209/f7642259-58c6-48a2-9917-1ab3a0013f5c)
-
+</details>
 
 
 # Scripting
